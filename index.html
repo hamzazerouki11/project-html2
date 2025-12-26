@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HAMZA CHESSE — Menu</title>
+
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 2rem;
+        background: #fff8f0;
+        color: #333333;
+      }
+
+      h1 {
+        color: #b85c38;
+        margin-bottom: 0.25rem;
+      }
+
+      h2 {
+        color: #7a3b2e;
+      }
+
+      section {
+        margin-bottom: 1.5rem;
+      }
+
+      ul {
+        list-style: none;
+        margin-left: 0;
+        padding-left: 0;
+      }
+
+      .menu-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin: 0.6rem 0;
+        padding: 0.5rem 0;
+        border-bottom: 1px dashed #eee;
+      }
+
+      .item-img {
+        width: 80px;
+        height: 80px;
+        object-fit: cover;
+        border-radius: 6px;
+      }
+
+      .item-content {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .item-name {
+        font-weight: 700;
+      }
+
+      .item-desc {
+        color: #555;
+        font-style: italic;
+        margin-top: 0.25rem;
+      }
+
+      .item-price {
+        margin-left: auto;
+        font-weight: 700;
+        color: #7a3b2e;
+      }
+
+      @media (max-width: 600px) {
+        .menu-item {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .item-price {
+          margin-left: 0;
+          margin-top: 0.5rem;
+        }
+      }
+
+      footer {
+        margin-top: 2rem;
+        border-top: 1px solid #eee;
+        padding-top: 1rem;
+      }
+
+      .contact-link {
+        color: #b85c38;
+        text-decoration: none;
+      }
+
+      .contact-link:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <h1>Hamza Chesse — Menu</h1>
+    </header>
+
+    <main>
+      <!-- ENTRÉES -->
+      <section>
+        <h2>Entrées</h2>
+        <ul>
+          <li class="menu-item">
+            <img
+              class="item-img"
+              src="images/bruschetta.jpg"
+              alt="Bruschetta Classique"
+              loading="lazy"
+            />
+            <div class="item-content">
+              <span class="item-name">Bruschetta Classique</span>
+              <span class="item-desc">
+                Pain grillé artisanal garni de tomates San Marzano, basilic
+                frais et huile d'olive extra-vierge.
+              </span>
+            </div>
+            <span class="item-price">€6.50</span>
+          </li>
+
+          <li class="menu-item">
+            <img
+              class="item-img"
+              src="images/caprese.jpg"
+              alt="Salade Caprese"
+              loading="lazy"
+            />
+            <div class="item-content">
+              <span class="item-name">Salade Caprese</span>
+              <span class="item-desc">
+                Tomates, mozzarella di bufala et vinaigre balsamique.
+              </span>
+            </div>
+            <span class="item-price">€7.00</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- PLATS -->
+      <section>
+        <h2>Plats principaux</h2>
+        <ul>
+          <li class="menu-item">
+            <img
+              class="item-img"
+              src="images/pasta.jpg"
+              alt="Pâtes Primavera"
+              loading="lazy"
+            />
+            <div class="item-content">
+              <span class="item-name">Pâtes Primavera</span>
+              <span class="item-desc">
+                Tagliatelles maison et légumes croquants.
+              </span>
+            </div>
+            <span class="item-price">€12.50</span>
+          </li>
+
+          <li class="menu-item">
+            <img
+              class="item-img"
+              src="images/salmon.jpg"
+              alt="Filet de Saumon"
+              loading="lazy"
+            />
+            <div class="item-content">
+              <span class="item-name">Filet de Saumon</span>
+              <span class="item-desc">
+                Saumon rôti, beurre citronné et asperges.
+              </span>
+            </div>
+            <span class="item-price">€16.00</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- DESSERTS -->
+      <section>
+        <h2>Desserts</h2>
+        <ul>
+          <li class="menu-item">
+            <img
+              class="item-img"
+              src="images/tiramisu.jpg"
+              alt="Tiramisu"
+              loading="lazy"
+            />
+            <div class="item-content">
+              <span class="item-name">Tiramisu</span>
+              <span class="item-desc">
+                Mascarpone onctueux et espresso intense.
+              </span>
+            </div>
+            <span class="item-price">€6.00</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        <a class="contact-link" href="contact.html">
+          Contactez-nous pour réserver ou poser une question
+        </a>
+      </p>
+    </footer>
+  </body>
+</html>
